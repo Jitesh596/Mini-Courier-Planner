@@ -1,0 +1,44 @@
+====================================================================
+                 MINI-COURIER PLANNER
+====================================================================
+Input parcels           : 12
+Parcel capacity         : 15.00 kg
+
+1. PARCEL PRIORITIZATION (Merge Sort)
+   ID      Priority   Deadline (h)   Weight (kg)   Reward
+   ------------------------------------------------------------
+   P011       5           2            1.00          45
+   P004       5           3            3.00         100
+   P001       5           4            2.50          90
+   P006       5           5            1.50          80
+   P002       4           6            4.00         120
+   P009       4           7            3.50         110
+   P007       4           8            4.50         130
+   P008       3           9            6.00         160
+   P003       3           10           5.50         150
+   P005       2           12           2.00          70
+   P012       2           16           2.50          85
+   P010       1           14           2.00          60
+
+2. OPTIMAL BOX FILLING (0/1 Knapsack DP)
+   Selected parcels:
+   - P011: Anaya, destination D3, 1.00 kg, 45 points
+   - P001: Asha, destination D1, 2.50 kg, 90 points
+   - P006: Kabir, destination D2, 1.50 kg, 80 points
+   - P009: Naina, destination D5, 3.50 kg, 110 points
+   - P005: Sara, destination D5, 2.00 kg, 70 points
+   - P012: Reyansh, destination D5, 2.50 kg, 85 points
+   - P010: Vihaan, destination D1, 2.00 kg, 60 points
+   Total packed weight   : 15.00 kg
+   Unused capacity       : 0.00 kg
+   Total reward points   : 540
+   Not selected          : 5 parcel(s)
+
+3. DELIVERY ROUTE (Dijkstra + Nearest Neighbor TSP)
+   Delivery order        : D1 -> D2 -> D3 -> D5
+   Travel path           : DEPOT -> D1 -> D2 -> D3 -> D5 -> DEPOT
+   Total route distance  : 23.00 km
+   Return to depot       : Yes
+
+Plan saved to results/plan_summary.json
+====================================================================

@@ -1,0 +1,18 @@
+{
+  "depot": "DEPOT",
+  "nodes": ["DEPOT", "D1", "D2", "D3", "D4", "D5"],
+  "edges": [
+    {"from": "DEPOT", "to": "D1", "distance_km": 4.0},
+    {"from": "DEPOT", "to": "D2", "distance_km": 6.0},
+    {"from": "DEPOT", "to": "D3", "distance_km": 9.0},
+    {"from": "DEPOT", "to": "D4", "distance_km": 8.0},
+    {"from": "DEPOT", "to": "D5", "distance_km": 10.0},
+    {"from": "D1", "to": "D2", "distance_km": 3.0},
+    {"from": "D1", "to": "D3", "distance_km": 7.0},
+    {"from": "D2", "to": "D3", "distance_km": 2.0},
+    {"from": "D2", "to": "D4", "distance_km": 5.0},
+    {"from": "D3", "to": "D4", "distance_km": 3.0},
+    {"from": "D3", "to": "D5", "distance_km": 4.0},
+    {"from": "D4", "to": "D5", "distance_km": 2.0}
+  ]
+}

@@ -1,0 +1,13 @@
+parcel_id,recipient,destination,weight_kg,priority,deadline_hours,reward_points
+P001,Asha,D1,2.5,5,4,90
+P002,Rohan,D2,4.0,4,6,120
+P003,Meera,D3,5.5,3,10,150
+P004,Arjun,D4,3.0,5,3,100
+P005,Sara,D5,2.0,2,12,70
+P006,Kabir,D2,1.5,5,5,80
+P007,Isha,D3,4.5,4,8,130
+P008,Dev,D4,6.0,3,9,160
+P009,Naina,D5,3.5,4,7,110
+P010,Vihaan,D1,2.0,1,14,60
+P011,Anaya,D3,1.0,5,2,45
+P012,Reyansh,D5,2.5,2,16,85

@@ -1,0 +1,244 @@
+{
+  "sorted_parcels": [
+    {
+      "parcel_id": "P011",
+      "recipient": "Anaya",
+      "destination": "D3",
+      "weight_kg": 1.0,
+      "priority": 5,
+      "deadline_hours": 2,
+      "reward_points": 45
+    },
+    {
+      "parcel_id": "P004",
+      "recipient": "Arjun",
+      "destination": "D4",
+      "weight_kg": 3.0,
+      "priority": 5,
+      "deadline_hours": 3,
+      "reward_points": 100
+    },
+    {
+      "parcel_id": "P001",
+      "recipient": "Asha",
+      "destination": "D1",
+      "weight_kg": 2.5,
+      "priority": 5,
+      "deadline_hours": 4,
+      "reward_points": 90
+    },
+    {
+      "parcel_id": "P006",
+      "recipient": "Kabir",
+      "destination": "D2",
+      "weight_kg": 1.5,
+      "priority": 5,
+      "deadline_hours": 5,
+      "reward_points": 80
+    },
+    {
+      "parcel_id": "P002",
+      "recipient": "Rohan",
+      "destination": "D2",
+      "weight_kg": 4.0,
+      "priority": 4,
+      "deadline_hours": 6,
+      "reward_points": 120
+    },
+    {
+      "parcel_id": "P009",
+      "recipient": "Naina",
+      "destination": "D5",
+      "weight_kg": 3.5,
+      "priority": 4,
+      "deadline_hours": 7,
+      "reward_points": 110
+    },
+    {
+      "parcel_id": "P007",
+      "recipient": "Isha",
+      "destination": "D3",
+      "weight_kg": 4.5,
+      "priority": 4,
+      "deadline_hours": 8,
+      "reward_points": 130
+    },
+    {
+      "parcel_id": "P008",
+      "recipient": "Dev",
+      "destination": "D4",
+      "weight_kg": 6.0,
+      "priority": 3,
+      "deadline_hours": 9,
+      "reward_points": 160
+    },
+    {
+      "parcel_id": "P003",
+      "recipient": "Meera",
+      "destination": "D3",
+      "weight_kg": 5.5,
+      "priority": 3,
+      "deadline_hours": 10,
+      "reward_points": 150
+    },
+    {
+      "parcel_id": "P005",
+      "recipient": "Sara",
+      "destination": "D5",
+      "weight_kg": 2.0,
+      "priority": 2,
+      "deadline_hours": 12,
+      "reward_points": 70
+    },
+    {
+      "parcel_id": "P012",
+      "recipient": "Reyansh",
+      "destination": "D5",
+      "weight_kg": 2.5,
+      "priority": 2,
+      "deadline_hours": 16,
+      "reward_points": 85
+    },
+    {
+      "parcel_id": "P010",
+      "recipient": "Vihaan",
+      "destination": "D1",
+      "weight_kg": 2.0,
+      "priority": 1,
+      "deadline_hours": 14,
+      "reward_points": 60
+    }
+  ],
+  "selected_parcels": [
+    {
+      "parcel_id": "P011",
+      "recipient": "Anaya",
+      "destination": "D3",
+      "weight_kg": 1.0,
+      "priority": 5,
+      "deadline_hours": 2,
+      "reward_points": 45
+    },
+    {
+      "parcel_id": "P001",
+      "recipient": "Asha",
+      "destination": "D1",
+      "weight_kg": 2.5,
+      "priority": 5,
+      "deadline_hours": 4,
+      "reward_points": 90
+    },
+    {
+      "parcel_id": "P006",
+      "recipient": "Kabir",
+      "destination": "D2",
+      "weight_kg": 1.5,
+      "priority": 5,
+      "deadline_hours": 5,
+      "reward_points": 80
+    },
+    {
+      "parcel_id": "P009",
+      "recipient": "Naina",
+      "destination": "D5",
+      "weight_kg": 3.5,
+      "priority": 4,
+      "deadline_hours": 7,
+      "reward_points": 110
+    },
+    {
+      "parcel_id": "P005",
+      "recipient": "Sara",
+      "destination": "D5",
+      "weight_kg": 2.0,
+      "priority": 2,
+      "deadline_hours": 12,
+      "reward_points": 70
+    },
+    {
+      "parcel_id": "P012",
+      "recipient": "Reyansh",
+      "destination": "D5",
+      "weight_kg": 2.5,
+      "priority": 2,
+      "deadline_hours": 16,
+      "reward_points": 85
+    },
+    {
+      "parcel_id": "P010",
+      "recipient": "Vihaan",
+      "destination": "D1",
+      "weight_kg": 2.0,
+      "priority": 1,
+      "deadline_hours": 14,
+      "reward_points": 60
+    }
+  ],
+  "rejected_parcels": [
+    {
+      "parcel_id": "P004",
+      "recipient": "Arjun",
+      "destination": "D4",
+      "weight_kg": 3.0,
+      "priority": 5,
+      "deadline_hours": 3,
+      "reward_points": 100
+    },
+    {
+      "parcel_id": "P002",
+      "recipient": "Rohan",
+      "destination": "D2",
+      "weight_kg": 4.0,
+      "priority": 4,
+      "deadline_hours": 6,
+      "reward_points": 120
+    },
+    {
+      "parcel_id": "P007",
+      "recipient": "Isha",
+      "destination": "D3",
+      "weight_kg": 4.5,
+      "priority": 4,
+      "deadline_hours": 8,
+      "reward_points": 130
+    },
+    {
+      "parcel_id": "P008",
+      "recipient": "Dev",
+      "destination": "D4",
+      "weight_kg": 6.0,
+      "priority": 3,
+      "deadline_hours": 9,
+      "reward_points": 160
+    },
+    {
+      "parcel_id": "P003",
+      "recipient": "Meera",
+      "destination": "D3",
+      "weight_kg": 5.5,
+      "priority": 3,
+      "deadline_hours": 10,
+      "reward_points": 150
+    }
+  ],
+  "capacity_kg": 15.0,
+  "total_weight_kg": 15.0,
+  "unused_capacity_kg": 0.0,
+  "total_reward_points": 540,
+  "delivery_order": [
+    "D1",
+    "D2",
+    "D3",
+    "D5"
+  ],
+  "route_nodes": [
+    "DEPOT",
+    "D1",
+    "D2",
+    "D3",
+    "D5",
+    "DEPOT"
+  ],
+  "total_distance_km": 23.0,
+  "returns_to_depot": true
+}

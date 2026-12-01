@@ -1,0 +1,17 @@
+algorithm,input_size,median_seconds,repeats
+Merge Sort,100,0.00015603,5
+Merge Sort,500,0.00116867,5
+Merge Sort,1000,0.00342896,5
+Merge Sort,2000,0.00638456,5
+0/1 Knapsack DP,10,0.01169468,5
+0/1 Knapsack DP,25,0.03569065,5
+0/1 Knapsack DP,40,0.06820109,5
+0/1 Knapsack DP,60,0.09114747,5
+Dijkstra,50,0.00006652,5
+Dijkstra,100,0.00012017,5
+Dijkstra,200,0.00028322,5
+Dijkstra,400,0.00060273,5
+Nearest Neighbor TSP,10,0.00013157,5
+Nearest Neighbor TSP,20,0.00060268,5
+Nearest Neighbor TSP,30,0.00130527,5
+Nearest Neighbor TSP,40,0.00260075,5
